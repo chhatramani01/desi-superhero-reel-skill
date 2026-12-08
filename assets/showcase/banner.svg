@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Desi Superhero Director — Nepal × India · Cinematic AI Video Skill">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060B33"/>
+      <stop offset="0.55" stop-color="#101d6e"/>
+      <stop offset="1" stop-color="#1E34C8"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd98a"/>
+      <stop offset="1" stop-color="#F5A742"/>
+    </linearGradient>
+    <linearGradient id="cape" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e2483d"/>
+      <stop offset="1" stop-color="#9e1b32"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sky -->
+  <rect x="0" y="0" width="1280" height="360" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#ffffff" opacity="0.55">
+    <circle cx="90" cy="42" r="2"/><circle cx="210" cy="88" r="1.4"/><circle cx="330" cy="30" r="1.6"/>
+    <circle cx="520" cy="58" r="1.3"/><circle cx="700" cy="26" r="1.8"/><circle cx="880" cy="70" r="1.3"/>
+    <circle cx="1040" cy="36" r="1.6"/><circle cx="1180" cy="84" r="1.4"/><circle cx="620" cy="104" r="1.2"/>
+    <circle cx="430" cy="96" r="1.2"/><circle cx="990" cy="120" r="1.1"/><circle cx="150" cy="140" r="1.1"/>
+  </g>
+
+  <!-- low sun -->
+  <circle cx="1015" cy="238" r="86" fill="url(#sun)" opacity="0.9"/>
+  <circle cx="1015" cy="238" r="118" fill="#F5A742" opacity="0.16"/>
+
+  <!-- Himalaya silhouette (back range) -->
+  <path fill="#8fa8e8" opacity="0.5" d="M0,238 L90,168 L150,205 L235,128 L300,182 L372,110 L448,178 L520,138 L606,196 L690,120 L770,184 L845,142 L930,200 L1010,132 L1095,190 L1170,150 L1280,208 L1280,360 L0,360 Z"/>
+  <!-- snow caps -->
+  <g fill="#eef3ff" opacity="0.85">
+    <path d="M235,128 L258,152 L244,150 L235,162 L224,149 L213,153 Z"/>
+    <path d="M372,110 L398,138 L382,135 L371,149 L360,134 L348,139 Z"/>
+    <path d="M690,120 L714,146 L699,143 L689,156 L678,142 L666,147 Z"/>
+    <path d="M1010,132 L1033,156 L1019,153 L1009,165 L999,152 L988,157 Z"/>
+  </g>
+  <!-- front hills -->
+  <path fill="#0a1440" opacity="0.85" d="M0,286 Q180,238 360,272 T760,266 T1280,282 L1280,360 L0,360 Z"/>
+
+  <!-- ground -->
+  <rect x="0" y="318" width="1280" height="42" fill="#05081f"/>
+
+  <!-- Kathmandu temple silhouette (pagoda, left-centre) -->
+  <g fill="#04061a">
+    <rect x="238" y="252" width="86" height="66"/>
+    <path d="M222,252 L340,252 L316,232 L246,232 Z"/>
+    <rect x="256" y="206" width="50" height="28"/>
+    <path d="M240,206 L322,206 L300,188 L262,188 Z"/>
+    <rect x="270" y="166" width="22" height="24"/>
+    <path d="M254,166 L308,166 L292,150 L270,150 Z"/>
+    <rect x="278" y="138" width="6" height="14"/>
+    <!-- temple base steps -->
+    <rect x="228" y="312" width="106" height="6"/>
+    <rect x="218" y="318" width="126" height="6"/>
+  </g>
+  <!-- stupa silhouette (right of temple) -->
+  <g fill="#04061a">
+    <path d="M392,318 a44,40 0 0 1 88,0 Z"/>
+    <rect x="428" y="238" width="16" height="42"/>
+    <path d="M420,238 L452,238 L444,224 L428,224 Z"/>
+    <rect x="380" y="318" width="112" height="6"/>
+  </g>
+
+  <!-- hero silhouette on a rooftop (right) -->
+  <g>
+    <!-- cape -->
+    <path fill="url(#cape)" d="M1002,150 C962,196 946,252 952,318 L1036,318 C1030,262 1028,204 1018,158 Z"/>
+    <!-- body -->
+    <path fill="#0a0d26" d="M985,318 L990,238 Q991,196 1004,168 L1022,168 Q1034,196 1035,238 L1040,318 L1018,318 L1013,252 L1008,318 Z"/>
+    <!-- head with topi -->
+    <circle cx="1013" cy="146" r="17" fill="#0a0d26"/>
+    <path fill="#0a0d26" d="M994,140 Q1013,124 1032,140 L1030,132 Q1013,120 996,132 Z"/>
+    <!-- arm akimbo -->
+    <path fill="#0a0d26" d="M990,196 Q962,214 958,244 L972,250 Q978,226 996,214 Z"/>
+    <!-- chest emblem (khukuri-curve glow) -->
+    <path fill="#F5A742" d="M1004,206 q10,8 20,2 q-8,10 -20,6 q-4,-4 0,-8 Z"/>
+  </g>
+  <!-- rooftop line under hero -->
+  <rect x="930" y="318" width="210" height="7" fill="#04061a"/>
+  <rect x="958" y="298" width="26" height="20" fill="#04061a"/>
+
+  <!-- title -->
+  <text x="64" y="128" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" letter-spacing="2" fill="#ffffff">DESI SUPERHERO</text>
+  <text x="64" y="192" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="bold" letter-spacing="2" fill="#F5A742">DIRECTOR</text>
+
+  <!-- subtitle -->
+  <text x="66" y="240" font-family="Arial, Helvetica, sans-serif" font-size="25" fill="#dbe4ff">Nepal × India · Cinematic AI Video Skill — Claude · ChatGPT · Gemini Flow</text>
+
+  <!-- accent rule -->
+  <rect x="66" y="262" width="560" height="4" rx="2" fill="#F5A742"/>
+  <text x="66" y="296" font-family="Arial, Helvetica, sans-serif" font-size="17" fill="#9fb2ec">Realism-first · Nepal + India region packs · Seedance &amp; Veo 3.1 prompts</text>
+</svg>
